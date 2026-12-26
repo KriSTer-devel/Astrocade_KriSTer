@@ -1,0 +1,10 @@
+{
+  "core_id": "astrocade",
+  "name": "Bally Astrocade",
+  "category": "Console",
+  "repo": "KriSTer-devel/Astrocade_KriSTer",
+  "upstream_repo": "https://github.com/MiSTer-devel/Astrocade_MiSTer",
+  "upstream_commit": "5173e5078933",
+  "status": "PORTED + VERILATOR SV-LINT PASS (pending morning Vivado .bit.bin & KV260 HDMI test)",
+  "notes": "Fixed ADC_BUS inout; PLL 14.318MHz (0.004% err)."
+}
